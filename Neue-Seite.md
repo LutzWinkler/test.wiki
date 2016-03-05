@@ -1,1 +1,0 @@
-Lässt sich die löschen?
